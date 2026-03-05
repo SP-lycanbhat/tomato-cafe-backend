@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+motor
+pydantic[email]
+python-jose[cryptography]
+passlib
+bcrypt==3.2.0
+weasyprint
+jinja2
+python-multipart
+python-dotenv
+openpyxl==3.1.5
